@@ -1,8 +1,8 @@
 class Gomniroute < Formula
   desc "Local LLM gateway that speaks every major wire protocol"
   homepage "https://github.com/kiliczsh/gomniroute"
-  url "https://github.com/kiliczsh/gomniroute/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "52f64793db1b732744f480b833e75057a5a8fe15a2fb660461e72a1b392937fc"
+  url "https://github.com/kiliczsh/gomniroute/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "dd2ff41760d49e4c00302b2804e471cc3a851126ff2d3d22868b12a8275d29d6"
   license "MIT"
   head "https://github.com/kiliczsh/gomniroute.git", branch: "main"
 
